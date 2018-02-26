@@ -2,7 +2,7 @@
 
 [ORIGINAL POST](https://www.intersysconsulting.com/blog/driven-big-data-design-patterns/)
 
-![pic1](https://github.com/ayushhub/blogs/blob/master/Blog1-Ayush-ArchitectureTable.png)
+![pic1](https://github.com/ayushhub/blogs/blob/master/Blog1-Ayush-ArchitecturePatterns-150x150.png)
 
 Big Data ecosystem is a never ending list of open source and proprietary solutions, and in my view, nearly all of them share common roots and fundamentals of good old platforms that we grew up with. With that as the basis, our topic for today is about architecture and design patterns in the Big Data world. Also, this will be my first blog in a series “Driven By Big Data” covering some more complex and exciting topics I see with various clients.
 
