@@ -1,4 +1,4 @@
-**Blockchain, along with Big Data and Artificial Intelligence**
+**NY Blockchain Seminar, along with Big Data and Artificial Intelligence**
 
 [ORIGINAL POST](https://www.linkedin.com/pulse/what-expect-next-blockchain-along-big-data-ai-ayush-kumar/)
 
