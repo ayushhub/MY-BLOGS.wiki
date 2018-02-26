@@ -1,1 +1,2 @@
-Welcome to the blogs wiki!
+Welcome to my blogs wiki!
+I am a Solutions Architect, based out of New York. My key focus areas include defining Blockchain, Big Data implementation and strategy, running global competency centers, data engineering, cloud computing, and advanced analytics. I have worked as a independent consultant for numerous years and with the Big 5 including Practice Lead at Intersys, Chief Architect at Tata Americas Inc., Principal with Capgemini America Inc. and have been managing various Fortune 500 clients in North America (Including Canada). I have been responsible for setting up Big Data platforms in different industries like Banking, Capital Markets, Insurance, Media, and Hospitality.
